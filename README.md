@@ -1,9 +1,7 @@
-## Hi there 👋
-
-<!--<!-- ===================== HEADER ===================== -->
+<!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00c9a7&height=240&section=header&text=Lakshmi%20Suseelan&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cyber%20Security%20Professional%20%7C%20Threat%20Detection%20%26%20Incident%20Response&descSize=17&descAlignY=58" width="100%" alt="header"/>
+<img src="https://raw.githubusercontent.com/Lakshmi-suseelan/Lakshmi-suseelan/main/assets/header.svg" width="100%" alt="Lakshmi Suseelan - Cyber Security"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00C9A7&center=true&vCenter=true&width=720&lines=Hunting+threats%2C+one+packet+at+a+time+%F0%9F%95%B5%EF%B8%8F%E2%80%8D%E2%99%80%EF%B8%8F;Building+AI-powered+security+tools+%F0%9F%A4%96;Blue+Team+mindset+%7C+Red+Team+curiosity+%F0%9F%9B%A1%EF%B8%8F;Turning+logs+into+answers+%F0%9F%93%8A" alt="Typing SVG" />
@@ -122,7 +120,7 @@ A **Django-based web application** that uses **computer vision and AI** to monit
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![AI](https://img.shields.io/badge/AI%20%2F%20ML-00c9a7?style=flat-square)
 
-<a href="https://github.com/Lakshmi-suseelan/YOUR-REPO-NAME-1">
+<a href="https://github.com/Lakshmi-suseelan/AI-Intelligent-Visitor-Monitoring-System">
   <img src="https://img.shields.io/badge/View%20Repository-00c9a7?style=for-the-badge&logo=github&logoColor=white" alt="Repo 1"/>
 </a>
 
@@ -144,7 +142,7 @@ A **Django-based security monitoring platform** that tracks authentication activ
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Security](https://img.shields.io/badge/Threat%20Detection-c0392b?style=flat-square)
 
-<a href="https://github.com/Lakshmi-suseelan/YOUR-REPO-NAME-2">
+<a href="https://github.com/Lakshmi-suseelan/LogSentinel">
   <img src="https://img.shields.io/badge/View%20Repository-00c9a7?style=for-the-badge&logo=github&logoColor=white" alt="Repo 2"/>
 </a>
 
@@ -241,21 +239,8 @@ A **Django-based security monitoring platform** that tracks authentication activ
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9a7,50:203a43,100:0f2027&height=140&section=footer&animation=fadeIn" width="100%" alt="footer"/>
+<img src="https://raw.githubusercontent.com/Lakshmi-suseelan/Lakshmi-suseelan/main/assets/footer.svg" width="100%" alt="footer"/>
 
 **⭐ Thanks for stopping by! If you like my work, drop a star on my repos. ⭐**
 
 </div>
-**Lakshmi-suseelan/Lakshmi-suseelan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
