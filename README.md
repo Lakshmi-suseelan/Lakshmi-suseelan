@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Lakshmi-suseelan/Lakshmi-suseelan/main/assets/header.svg" width="100%" alt="Lakshmi Suseelan - Cyber Security"/>
+<img src="assets/header.svg" width="100%" alt="Lakshmi Suseelan - Cyber Security"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00C9A7&center=true&vCenter=true&width=720&lines=Hunting+threats%2C+one+packet+at+a+time+%F0%9F%95%B5%EF%B8%8F%E2%80%8D%E2%99%80%EF%B8%8F;Building+AI-powered+security+tools+%F0%9F%A4%96;Blue+Team+mindset+%7C+Red+Team+curiosity+%F0%9F%9B%A1%EF%B8%8F;Turning+logs+into+answers+%F0%9F%93%8A" alt="Typing SVG" />
@@ -239,7 +239,7 @@ A **Django-based security monitoring platform** that tracks authentication activ
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Lakshmi-suseelan/Lakshmi-suseelan/main/assets/footer.svg" width="100%" alt="footer"/>
+<img src="assets/footer.svg" width="100%" alt="footer"/>
 
 **⭐ Thanks for stopping by! If you like my work, drop a star on my repos. ⭐**
 
